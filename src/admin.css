@@ -1,0 +1,29 @@
+.admin-container {
+  min-height: 80vh;
+  font-family: "Poppins", sans-serif;
+}
+
+.customers-list {
+  max-height: 60vh;
+}
+
+.orders-table {
+  max-height: 70vh;
+  overflow: auto;
+}
+
+.table td, .table th {
+  vertical-align: middle;
+}
+
+details summary::-webkit-details-marker {
+  display: none;
+}
+details summary:before {
+  content: "▸ ";
+  display: inline-block;
+  transform-origin: center;
+}
+details[open] summary:before {
+  content: "▾ ";
+}

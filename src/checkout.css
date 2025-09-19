@@ -1,0 +1,47 @@
+.checkout-container {
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+.checkout-title {
+  font-weight: bold;
+  color: #2c3e50;
+  letter-spacing: 1px;
+}
+
+.checkout-card,
+.checkout-summary {
+  border-radius: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.checkout-card:hover,
+.checkout-summary:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.checkout-btn {
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.checkout-btn:hover {
+  background: #27ae60;
+  transform: scale(1.03);
+}
+
+.list-group-item {
+  border: none;
+  background: #f8f9fa;
+  font-size: 15px;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

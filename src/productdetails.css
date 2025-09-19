@@ -1,0 +1,53 @@
+body {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+
+}
+.style {
+    margin-top: 20px;
+    font-weight: bolder;
+    text-align: center;
+    border: 4px outset #343a40;
+    padding-top: 10px;
+    border-radius: 10px;
+    background-color: white;
+}
+.card-body p {
+    color: red;
+}
+.card-body a{
+     background-color: white;
+     color: black;
+}
+.card-body a:hover{
+    background-color: black;
+}
+#text-banner{
+    position: absolute;
+    text-align: center;
+}
+.product-details {
+    max-width: 600px;
+    margin: 20px auto;
+    text-align: center;
+}
+.product-details img {
+    width: 100%;
+    max-width: 300px;
+    margin-bottom: 20px;
+}
+.product-details h1, .product-details p {
+    margin: 10px 0;
+}
+.btn {
+    padding: 10px 20px;
+    background-color: #28a745;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+.btn:hover {
+    background-color: #218838;
+}
